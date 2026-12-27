@@ -1,1 +1,4 @@
 /data/articles/
+/data/articles_per_category_filtered.csv
+/data/embeddings_df.csv
+/nietmeenenmen.py
