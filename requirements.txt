@@ -2,3 +2,6 @@ kagglehub
 pandas
 openpyxl
 sentence_transformers
+scikit-learn
+seaborn
+mathplotlib
